@@ -1,14 +1,14 @@
-import { createLocalFontProcessor } from '@unocss/preset-web-fonts/local'
 import {
   defineConfig,
   presetAttributify,
   presetIcons,
   presetTypography,
+  presetUno,
   presetWebFonts,
-  presetWind4,
   transformerDirectives,
   transformerVariantGroup,
 } from 'unocss'
+import { presetWind4 } from '@unocss/preset-wind'
 
 export default defineConfig({
   shortcuts: [
@@ -20,6 +20,7 @@ export default defineConfig({
     presetAttributify(),
     presetIcons({
       scale: 1.2,
+      warn: true,
     }),
     presetTypography(),
     presetWebFonts({
@@ -28,7 +29,6 @@ export default defineConfig({
         serif: 'DM Serif Display',
         mono: 'DM Mono',
       },
-      processors: createLocalFontProcessor(),
     }),
   ],
   transformers: [

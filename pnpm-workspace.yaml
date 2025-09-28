@@ -1,4 +1,5 @@
 packages: []
+
 catalogs:
   build:
     '@nuxt/devtools': ^2.6.2
@@ -8,7 +9,7 @@ catalogs:
     '@pinia/nuxt': ^0.11.1
     '@unocss/eslint-config': ^66.3.3
     '@unocss/nuxt': ^66.3.3
-    '@vite-pwa/nuxt': ^1.0.4
+    '@vite-pwa/nuxt': catalog:build
     '@vueuse/nuxt': ^13.5.0
     nuxt: ^4.0.0
     unocss: ^66.3.3
@@ -27,7 +28,20 @@ catalogs:
   icons:
     '@iconify-json/carbon': ^1.2.10
     '@iconify-json/twemoji': ^1.2.2
+
 onlyBuiltDependencies:
   - '@parcel/watcher'
   - esbuild
   - unrs-resolver
+catalog:
+  '@iconify-json/heroicons': ^1.2.3
+  '@iconify-json/lucide': ^1.2.68
+  '@iconify-json/tabler': ^1.2.23
+  '@iconify/vue': ^5.0.0
+  '@nuxt/ui': ^4.0.0
+  '@tinymce/tinymce-vue': ^6.3.0
+  '@vueuse/integrations': ^13.9.0
+  chart.js: ^4.5.0
+  dexie: ^4.2.0
+  tinymce: ^8.1.2
+  vue-chartjs: ^5.3.2
